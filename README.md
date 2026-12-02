@@ -250,6 +250,7 @@ A list of published Vision-Language-Action models, grouped by openness first (âœ
 - [Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) - Comprehensive VLA papers
 - [Awesome-RL-VLA](https://github.com/Denghaoyuan123/Awesome-RL-VLA) - RL + VLA
 - [Awesome-VLA (yueen-ma)](https://github.com/yueen-ma/Awesome-VLA) - 400+ papers visualized
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics reference with benchmark and dataset collections
 - [Awesome-Learning-for-Manipulation](https://github.com/Noietch/Awesome-Learning-for-Manipulation) - VLA, visuomotor, world models
 
 ---
