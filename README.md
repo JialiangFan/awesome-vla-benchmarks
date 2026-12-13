@@ -202,6 +202,7 @@ A list of published Vision-Language-Action models, grouped by openness first (âœ
 
 | Benchmark | Year | Extends | Key Focus | Links |
 |-----------|------|---------|-----------|-------|
+| **WorldFlux WF-512** | 2026 | Offline CI / ROS 2 / LeRobot | Counterfactual physical safety & open-weight VLA action-space stress (blind-corner occlusion, doorway glare, wet-floor braking, 250-step PushT) | [Site](https://worldflux.ai/benchmark) / [Leaderboard](https://worldflux.ai/leaderboard) / [Guide](https://worldflux.ai/guides/safevla-bench-allenai-vla-eval-vs-worldflux-ci) |
 | **ReaLM (Red-Teaming)** | 2026 | Physical-world VLMs | Unified red-teaming: 12 attack methods, 3 defenses, 13 VLMs | [Paper](https://arxiv.org/abs/2606.23892) |
 | **RedVLA** | 2026 | Multiple | Physical red teaming on real VLA-controlled robots; ASR up to 95.5% on 6 VLAs | [Paper](https://arxiv.org/abs/2604.22591) |
 | **LIBERO-X** | 2026 | LIBERO | Hierarchical robustness litmus test | - |
